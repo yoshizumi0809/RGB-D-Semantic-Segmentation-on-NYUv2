@@ -1,0 +1,22 @@
+# Dataset
+data/
+data.zip
+
+# Experiment results
+DDM_*/
+baseline_5fold_seed42/
+checkpoints/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Submission files
+submission.npy
+submission.zip
+
+# Cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
