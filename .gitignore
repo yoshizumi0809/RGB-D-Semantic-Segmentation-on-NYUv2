@@ -20,3 +20,8 @@ submission.zip
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+#実験結果
+*.csv
+*.png
+*.npz
